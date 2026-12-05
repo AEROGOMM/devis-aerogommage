@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Devis aérogommage gratuit | Applicateur agréé AEROGOMM près de chez vous</title>
+<meta name="description" content="Décapage par aérogommage : poutres, escaliers, façades, volets, véhicules, bateaux. Recevez gratuitement le devis d'un applicateur agréé AEROGOMM près de chez vous.">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+<!-- ═══════════════════════════════════════════════════════════
+     CONFIGURATION — à compléter (voir les étapes données par Claude)
+     ═══════════════════════════════════════════════════════════ -->
+<script>
+const CONFIG = {
+  // 1. Adresse Formspree du formulaire (créer un formulaire sur formspree.io
+  //    qui envoie les demandes vers la boîte « Réseau AEROGOMM »)
+  FORMSPREE_ENDPOINT: "https://formspree.io/f/mrpkgpoy",
+
+  // 2. Suivi des conversions Google Ads (laisser vide tant qu'il n'est pas créé)
+  //    ID du compte, de la forme "AW-123456789"
+  GOOGLE_ADS_ID: "",
+  //    Un libellé de conversion par type de demande (fourni par Google Ads)
+  CONVERSION_LABELS: {
+    "intérieur":  "",
+    "extérieur":  "",
+    "véhicules":  "",
+    "bateaux":    "",
+    "industrie":  ""
+  },
+
+  // 3. Téléphone affiché (laisser vide pour ne pas l'afficher)
+  TELEPHONE: ""
+};
+</script>
+<!-- Balise Google (chargée seulement si GOOGLE_ADS_ID est renseigné) -->
+<script>
+if (CONFIG.GOOGLE_ADS_ID) {
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.googletagmanager.com/gtag/js?id=" + CONFIG.GOOGLE_ADS_ID;
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  gtag("js", new Date());
+  gtag("config", CONFIG.GOOGLE_ADS_ID);
+}
+</script>
+
+<style>
+:root{
+  --navy-deep:#0c1c33; --navy:#132846; --blue:#2f6db3; --blue-bright:#3f85d6;
+  --blue-light:#8ec4ec; --blue-pale:#cfe4f7; --off:#f4f7fa; --steel:#54637a;
+  --line:#dde5ee; --green:#1f9d61; --red:#c0392b;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;color:var(--navy-deep);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.15}
+a{color:var(--blue)}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* En-tête */
+header{background:var(--navy-deep);color:#fff}
+.top{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px}
+.logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.15rem;letter-spacing:.02em}
+.logo span{display:block;font-size:.62rem;letter-spacing:.22em;color:var(--blue-light);font-weight:500}
+.tel{color:#fff;text-decoration:none;font-weight:600;border:1px solid rgba(255,255,255,.3);padding:8px 14px;border-radius:30px;font-size:.9rem;white-space:nowrap}
+
+/* Bandeau principal */
+.hero{background:linear-gradient(160deg,var(--navy-deep) 0%,var(--navy) 60%,#1d3a63 100%);color:#fff;padding:36px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:start}
+.eye{display:inline-block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--blue-light);margin-bottom:14px}
+.hero h1{font-size:clamp(1.9rem,4.2vw,2.9rem);margin-bottom:16px}
+.hero h1 em{font-style:normal;color:var(--blue-light)}
+.hero p.lead{color:#d6e4f3;font-size:1.05rem;margin-bottom:22px;max-width:520px}
+.checks{list-style:none;display:grid;gap:9px;margin-bottom:24px}
+.checks li{padding-left:28px;position:relative;color:#eef4fb}
+.checks li::before{content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--green);color:#fff;font-size:.75rem;display:grid;place-items:center;font-weight:700}
+.hero-photo{border-radius:14px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+
+/* Carte formulaire */
+.card{background:#fff;color:var(--navy-deep);border-radius:16px;padding:26px 24px;box-shadow:0 22px 50px rgba(0,0,0,.28)}
+.card h2{font-size:1.35rem;margin-bottom:4px}
+.badge{display:inline-block;background:#e8f6ee;color:var(--green);border:1px solid #bfe6cf;font-weight:700;font-size:.78rem;letter-spacing:.03em;padding:5px 11px;border-radius:30px;margin-bottom:10px}
+.card .sub{color:var(--steel);font-size:.9rem;margin-bottom:18px}
+.step-label{font-weight:600;font-size:.9rem;margin:14px 0 8px}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.cat{border:2px solid var(--line);background:var(--off);border-radius:10px;padding:10px 6px;text-align:center;cursor:pointer;font-size:.86rem;font-weight:600;color:var(--navy);transition:.15s;user-select:none}
+.cat .ico{display:block;font-size:1.35rem;margin-bottom:2px}
+.cat:hover{border-color:var(--blue-light)}
+.cat.on{border-color:var(--blue);background:var(--blue-pale)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+label.f{display:block;font-size:.8rem;font-weight:600;color:var(--steel);margin:10px 0 4px}
+input,select,textarea{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:9px;font:inherit;font-size:.95rem;background:#fff;color:var(--navy-deep)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue)}
+textarea{min-height:70px;resize:vertical}
+.rgpd{display:flex;gap:9px;align-items:flex-start;font-size:.76rem;color:var(--steel);margin-top:12px}
+.rgpd input{width:auto;margin-top:3px}
+.btn{display:block;width:100%;margin-top:16px;padding:15px;border:0;border-radius:10px;background:var(--blue);color:#fff;font:600 1.05rem 'Inter',sans-serif;cursor:pointer;transition:.15s}
+.btn:hover{background:var(--blue-bright)}
+.btn:disabled{opacity:.6;cursor:wait}
+.msg{margin-top:10px;font-size:.88rem;min-height:1.2em}
+.msg.err{color:var(--red)}
+.ok-box{text-align:center;padding:26px 6px}
+.ok-box .big{font-size:3rem}
+.ok-box h2{margin:8px 0}
+.hidden{display:none}
+
+/* Sections */
+section{padding:56px 0}
+section.alt{background:var(--off)}
+.s-title{text-align:center;font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:10px}
+.s-sub{text-align:center;color:var(--steel);max-width:640px;margin:0 auto 34px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.stp{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.stp b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;font-family:'Space Grotesk';margin-bottom:10px}
+.stp h3{font-size:1.08rem;margin-bottom:6px}
+.stp p{color:var(--steel);font-size:.93rem}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallery figure{border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.gallery img{width:100%;height:220px;object-fit:cover}
+.gallery figcaption{padding:10px 12px;font-size:.86rem;color:var(--steel)}
+.uses{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.use{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 10px;text-align:center}
+.use .ico{font-size:1.8rem}
+.use h3{font-size:.98rem;margin:6px 0 4px}
+.use p{font-size:.8rem;color:var(--steel)}
+.faq{max-width:760px;margin:0 auto}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:10px}
+.faq summary{font-weight:600;cursor:pointer}
+.faq p{margin-top:8px;color:var(--steel);font-size:.93rem}
+.cta{background:var(--navy-deep);color:#fff;text-align:center}
+.cta h2{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:12px}
+.cta a.btn{display:inline-block;width:auto;padding:14px 30px;text-decoration:none}
+footer{background:#08142a;color:#9fb2c8;font-size:.8rem;padding:22px 0;text-align:center}
+footer a{color:#cfe4f7}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-photo{display:none}
+  .hero .checks{display:none}
+  .hero p.lead{font-size:.98rem;margin-bottom:6px}
+  .steps,.gallery{grid-template-columns:1fr}
+  .uses{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:420px){
+  .cats{grid-template-columns:repeat(2,1fr)}
+  .row2{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap top">
+    <div class="logo">RÉSEAU AEROGOMM<span>APPLICATEURS AGRÉÉS EN AÉROGOMMAGE</span></div>
+    <a class="tel hidden" id="telLink" href="#">📞 <span id="telTxt"></span></a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eye">Réseau national d'applicateurs agréés depuis 2013</span>
+      <h1>Votre devis d'aérogommage <em>gratuit</em>, par un <em>applicateur agréé</em> près de chez vous</h1>
+      <p class="lead">Poutres, escaliers, façades, volets, portails, véhicules, bateaux : l'aérogommage décape en douceur, sans abîmer le support, sans produit chimique.</p>
+      <ul class="checks">
+        <li>Devis gratuit et sans engagement</li>
+        <li>Un applicateur agréé AEROGOMM de votre secteur vous recontacte rapidement</li>
+        <li>Applicateurs agréés : sélectionnés, formés à la méthode et équipés de matériel professionnel</li>
+        <li>Bois, pierre, métal, brique : décapage doux et précis</li>
+        <li>Sans produit chimique, le support est préservé</li>
+      </ul>
+      <div class="hero-photo">
+        <img src="https://www.aerogommage49.fr/decapage-escalier-avant-apres.jpg" alt="Escalier en bois décapé par aérogommage, avant et après" loading="eager">
+      </div>
+    </div>
+
+    <!-- FORMULAIRE -->
+    <div class="card" id="formCard">
+      <div id="formZone">
+        <div class="badge">✔ Applicateur agréé AEROGOMM</div>
+        <h2>Demande de devis gratuit</h2>
+        <p class="sub">2 minutes suffisent. Réponse rapide d'un applicateur agréé de votre secteur.</p>
+
+        <div class="step-label">1. Votre projet concerne :</div>
+        <div class="cats" id="cats">
+          <div class="cat" data-cat="intérieur"><span class="ico">🏠</span>Intérieur</div>
+          <div class="cat" data-cat="extérieur"><span class="ico">🏡</span>Extérieur</div>
+          <div class="cat" data-cat="véhicules"><span class="ico">🚗</span>Véhicule</div>
+          <div class="cat" data-cat="bateaux"><span class="ico">⛵</span>Bateau</div>
+          <div class="cat" data-cat="industrie"><span class="ico">🏭</span>Industrie</div>
+          <div class="cat" data-cat="autre"><span class="ico">❓</span>Autre</div>
+        </div>
+
+        <div class="step-label">2. Votre projet :</div>
+        <label class="f" for="quoi">Que faut-il décaper ?</label>
+        <input id="quoi" placeholder="Ex : escalier en chêne, poutres, façade bois, volets…">
+        <div class="row2">
+          <div>
+            <label class="f" for="surface">Surface approximative</label>
+            <input id="surface" placeholder="Ex : 20 m²">
+          </div>
+          <div>
+            <label class="f" for="dispo">Disponibilités pour être rappelé</label>
+            <input id="dispo" placeholder="Ex : 9h-12h">
+          </div>
+        </div>
+
+        <div class="step-label">3. Vos coordonnées :</div>
+        <label class="f" for="nom">Prénom et nom *</label>
+        <input id="nom" autocomplete="name">
+        <div class="row2">
+          <div>
+            <label class="f" for="tel">Téléphone *</label>
+            <input id="tel" type="tel" autocomplete="tel" inputmode="tel">
+          </div>
+          <div>
+            <label class="f" for="email">Email *</label>
+            <input id="email" type="email" autocomplete="email">
+          </div>
+        </div>
+        <div class="row2">
+          <div>
+            <label class="f" for="ville">Ville *</label>
+            <input id="ville" autocomplete="address-level2">
+          </div>
+          <div>
+            <label class="f" for="cp">Code postal *</label>
+            <input id="cp" inputmode="numeric" maxlength="5" autocomplete="postal-code">
+          </div>
+        </div>
+        <label class="f" for="precisions">Précisions (facultatif)</label>
+        <textarea id="precisions" placeholder="État actuel, accès, délai souhaité…"></textarea>
+
+        <label class="rgpd"><input type="checkbox" id="rgpd"> J'accepte que mes coordonnées soient transmises à un applicateur agréé du réseau AEROGOMM afin d'être recontacté pour mon devis. Elles ne sont utilisées pour aucun autre usage.</label>
+
+        <button class="btn" id="btnSend">Recevoir mon devis gratuit</button>
+        <div class="msg" id="msg"></div>
+        <p style="text-align:center;font-size:.8rem;color:var(--steel);margin-top:4px">✓ Gratuit &nbsp; ✓ Sans engagement &nbsp; ✓ Rappel rapide</p>
+      </div>
+
+      <div class="ok-box hidden" id="okZone">
+        <div class="big">✅</div>
+        <h2>Merci, votre demande est bien envoyée !</h2>
+        <p>Un applicateur agréé AEROGOMM de votre secteur va vous recontacter très rapidement.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2 class="s-title">Comment ça marche ?</h2>
+    <p class="s-sub">Un réseau d'applicateurs agréés, formés et équipés, partout en France.</p>
+    <div class="steps">
+      <div class="stp"><b>1</b><h3>Vous décrivez votre projet</h3><p>Quelques informations sur ce qu'il faut décaper et où vous vous trouvez.</p></div>
+      <div class="stp"><b>2</b><h3>Un applicateur agréé vous rappelle</h3><p>L'applicateur agréé le plus proche de chez vous étudie votre demande avec vous.</p></div>
+      <div class="stp"><b>3</b><h3>Vous recevez votre devis</h3><p>Gratuit et sans engagement. Vous décidez en toute liberté.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2 class="s-title">Pourquoi choisir un applicateur agréé AEROGOMM ?</h2>
+    <p class="s-sub">L'aérogommage demande du savoir-faire : un mauvais réglage peut abîmer le support. Avec un applicateur agréé, vous êtes entre de bonnes mains.</p>
+    <div class="steps agree">
+      <div class="stp"><b>✔</b><h3>Sélectionné par le réseau</h3><p>Chaque applicateur agréé a rejoint le réseau AEROGOMM, présent partout en France depuis 2013.</p></div>
+      <div class="stp"><b>✔</b><h3>Formé à la méthode</h3><p>Il maîtrise les réglages adaptés à chaque support : bois, pierre, métal, brique.</p></div>
+      <div class="stp"><b>✔</b><h3>Équipé en professionnel</h3><p>Matériel d'aérogommage professionnel et protection de la zone de chantier.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="s-title">Des résultats concrets</h2>
+    <p class="s-sub">Quelques chantiers réalisés par des applicateurs agréés AEROGOMM.</p>
+    <div class="gallery">
+      <figure><img src="https://www.aerogommage49.fr/decapage-facade-bois-avant.jpg" alt="Façade bois avant décapage" loading="lazy"><figcaption>Façade bois : avant</figcaption></figure>
+      <figure><img src="https://www.aerogommage49.fr/decapage-facade-bois-apres.jpg" alt="Façade bois après aérogommage" loading="lazy"><figcaption>Façade bois : après</figcaption></figure>
+      <figure><img src="https://www.aerogommage49.fr/escalier-decape-renovation-maison.jpg" alt="Escalier décapé" loading="lazy"><figcaption>Escalier en bois décapé</figcaption></figure>
+      <figure><img src="https://www.aerogommage49.fr/decapage-volets-angers.jpg" alt="Volets décapés" loading="lazy"><figcaption>Volets en bois</figcaption></figure>
+      <figure><img src="https://www.aerogommage49.fr/decapage-peinture-portail-fer-forge.jpg" alt="Portail en fer forgé décapé" loading="lazy"><figcaption>Portail en fer forgé</figcaption></figure>
+      <figure><img src="https://www.aerogommage49.fr/decapage-facade-bois-maison-rondins.jpg" alt="Maison en rondins décapée" loading="lazy"><figcaption>Maison en bois</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2 class="s-title">Ce que l'on décape</h2>
+    <p class="s-sub">L'aérogommage s'adapte à la plupart des supports et des surfaces.</p>
+    <div class="uses">
+      <div class="use"><div class="ico">🏠</div><h3>Intérieur</h3><p>Poutres, escaliers, meubles, plafonds, pierres</p></div>
+      <div class="use"><div class="ico">🏡</div><h3>Extérieur</h3><p>Façades, volets, portails, terrasses, bardages</p></div>
+      <div class="use"><div class="ico">🚗</div><h3>Véhicules</h3><p>Carrosseries, châssis, véhicules anciens</p></div>
+      <div class="use"><div class="ico">⛵</div><h3>Bateaux</h3><p>Coques, carènes, antifouling</p></div>
+      <div class="use"><div class="ico">🏭</div><h3>Industrie</h3><p>Machines, structures métalliques, bâtiments</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="s-title">Questions fréquentes</h2>
+    <div class="faq">
+      <details><summary>Qu'est-ce que l'aérogommage ?</summary><p>C'est une technique de décapage par projection d'un abrasif fin à basse pression. Elle retire peinture, vernis ou salissures sans creuser ni abîmer le support.</p></details>
+      <details><summary>Le devis est-il vraiment gratuit ?</summary><p>Oui. Le devis est gratuit et sans engagement : vous restez libre de donner suite ou non.</p></details>
+      <details><summary>Qu'est-ce qu'un applicateur agréé AEROGOMM ?</summary><p>C'est un professionnel sélectionné par le réseau AEROGOMM, formé à la technique de l'aérogommage et équipé de matériel professionnel. Il intervient dans son secteur avec le savoir-faire du réseau.</p></details>
+      <details><summary>Qui va me recontacter ?</summary><p>L'applicateur agréé AEROGOMM qui intervient dans votre secteur.</p></details>
+      <details><summary>Faut-il prévoir des travaux de protection ?</summary><p>L'applicateur protège la zone de travail. Il vous explique la préparation nécessaire lors de son appel.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Confiez votre projet à un applicateur agréé AEROGOMM</h2>
+    <a class="btn" href="#formCard">Demander mon devis gratuit</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Réseau AEROGOMM, applicateurs agréés en aérogommage – BIO TEAM FRANCE, SAS – 152 avenue du Général Patton, 49000 Angers – SIREN 830 109 195<br>
+    Vos données sont utilisées uniquement pour traiter votre demande de devis.
+  </div>
+</footer>
+
+<script>
+/* ── Téléphone affiché ── */
+if (CONFIG.TELEPHONE) {
+  const t = document.getElementById("telLink");
+  t.href = "tel:" + CONFIG.TELEPHONE.replace(/\s/g, "");
+  document.getElementById("telTxt").textContent = CONFIG.TELEPHONE;
+  t.classList.remove("hidden");
+}
+
+/* ── Choix de la catégorie ── */
+let categorie = "";
+document.querySelectorAll(".cat").forEach(el => {
+  el.addEventListener("click", () => {
+    document.querySelectorAll(".cat").forEach(c => c.classList.remove("on"));
+    el.classList.add("on");
+    categorie = el.dataset.cat;
+  });
+});
+
+/* ── Paramètres de suivi (clic Google Ads, UTM) ── */
+const params = new URLSearchParams(location.search);
+const suivi = {
+  gclid: params.get("gclid") || "",
+  utm_source: params.get("utm_source") || "",
+  utm_campaign: params.get("utm_campaign") || ""
+};
+
+/* ── Envoi ── */
+const $ = id => document.getElementById(id);
+$("btnSend").addEventListener("click", async () => {
+  const msg = $("msg");
+  msg.className = "msg"; msg.textContent = "";
+  const v = id => $(id).value.trim();
+
+  if (!categorie) return erreur("Choisissez le type de projet (étape 1).");
+  if (!v("nom") || !v("tel") || !v("email") || !v("ville") || !v("cp"))
+    return erreur("Merci de remplir les champs marqués d'une étoile *.");
+  if (!/^\S+@\S+\.\S+$/.test(v("email"))) return erreur("L'adresse email ne semble pas valide.");
+  if (!/^\d{5}$/.test(v("cp"))) return erreur("Le code postal doit comporter 5 chiffres.");
+  if (!$("rgpd").checked) return erreur("Merci de cocher la case d'accord pour être recontacté.");
+
+  // Même présentation que les notifications reçues jusqu'ici, pour ne rien changer au traitement
+  const sujet = `Nouveau prospect ! [google - ${categorie}]`;
+  const corps =
+`Bonjour, un nouveau prospect vient de s'inscrire sur votre site internet.
+
+Voici ses informations :
+
+Prénom, Nom : ${v("nom")}
+Email : ${v("email")}
+Numéro de téléphone : ${v("tel")}
+Ville : ${v("ville")}
+Code postal : ${v("cp")}
+
+Son projet :
+
+Type : ${categorie}
+Quoi ? ${v("quoi")}
+Taille surface ? ${v("surface")}
+Disponibilités : ${v("dispo")}
+Précisions : ${v("precisions")}
+
+Origine : Google Ads${suivi.gclid ? " (gclid " + suivi.gclid + ")" : ""}`;
+
+  const fd = new FormData();
+  fd.append("_subject", sujet);
+  fd.append("email", v("email"));          // permet de répondre directement au prospect
+  fd.append("message", corps);
+  fd.append("categorie", categorie);
+  fd.append("nom", v("nom"));
+  fd.append("telephone", v("tel"));
+  fd.append("ville", v("ville"));
+  fd.append("code_postal", v("cp"));
+  fd.append("origine", "Google Ads");
+  Object.entries(suivi).forEach(([k, val]) => val && fd.append(k, val));
+
+  $("btnSend").disabled = true;
+  $("btnSend").textContent = "Envoi en cours…";
+  try {
+    const res = await fetch(CONFIG.FORMSPREE_ENDPOINT, { method: "POST", headers: { Accept: "application/json" }, body: fd });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+
+    // Conversion Google Ads
+    const label = CONFIG.CONVERSION_LABELS[categorie];
+    if (window.gtag && CONFIG.GOOGLE_ADS_ID && label) {
+      gtag("event", "conversion", { send_to: CONFIG.GOOGLE_ADS_ID + "/" + label });
+    }
+    $("formZone").classList.add("hidden");
+    $("okZone").classList.remove("hidden");
+    $("formCard").scrollIntoView({ behavior: "smooth", block: "start" });
+  } catch (e) {
+    console.error(e);
+    erreur("L'envoi n'a pas fonctionné. Réessayez dans un instant" + (CONFIG.TELEPHONE ? " ou appelez le " + CONFIG.TELEPHONE : "") + ".");
+    $("btnSend").disabled = false;
+    $("btnSend").textContent = "Recevoir mon devis gratuit";
+  }
+
+  function erreur(t){ msg.className = "msg err"; msg.textContent = t; }
+});
+function erreur(t){ const m = $("msg"); m.className = "msg err"; m.textContent = t; }
+</script>
+</body>
+</html>
